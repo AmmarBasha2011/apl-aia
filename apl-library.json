@@ -1,0 +1,20 @@
+{
+  "name": "aia",
+  "package": "aia",
+  "version": "1.0.0",
+  "title": "مكتبة aia — مكتبة aia للغة APL للغة APL",
+  "description": "مكتبة aia للغة APL. كلمات عربية للغة APL تلف حزمة aia.",
+  "entry": "aia_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aia"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aia"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aia"
+}
